@@ -1,0 +1,123 @@
+# From the repository root:
+# uvx --from 'rendercv[full]==2.8' rendercv render assets/rendercv/sungsoo_lee_CV.yaml -o /tmp/sungsoo-cv
+# cp /tmp/sungsoo-cv/Sungsoo_Lee_CV.pdf assets/pdf/cv.pdf
+cv:
+  name: Sungsoo Lee
+  headline: Department of Data Science, Seoul National University of Science and Technology (SeoulTech)
+  email: sungsoo207@ds.seoultech.ac.kr
+  website: https://lee-sungsoo.github.io
+  custom_connections:
+    - placeholder: Google Scholar
+      fontawesome_icon: graduation-cap
+      url: https://scholar.google.com/citations?user=sy0--vAAAAAJ
+  sections:
+    Education:
+      - name: Ph.D. in Data Science (in progress)
+        summary: SeoulTech · Mar 2025 – Present
+        detail: "Advisor: Prof. Hakyeon Lee"
+      - name: M.S. in Data Science
+        summary: SeoulTech · Mar 2023 – Feb 2025
+        detail: "Thesis: *Translate patent vacancies into human-readable texts: Technology opportunities discovery with text embedding inversion*"
+    Research Interests:
+      - Agentic AI for evaluation, with applications in R&D proposal assessment and technology valuation. Broader interests include technology intelligence and opportunity discovery.
+    Publications:
+      - title: "Transforming market whitespaces into new product concepts: a text embedding and inversion approach"
+        authors: [Bin Xuan, "**Sungsoo Lee**", Hakyeon Lee]
+        journal: "*Journal of Engineering Design*, 37(5), 2063–2086"
+        date: "2026"
+        doi: 10.1080/09544828.2025.2568820
+        summary: Published online in 2025
+      - title: Navigating the AI technology landscape from GitHub data
+        authors: [Jaemyoung Choi, "**Sungsoo Lee**", Hakyeon Lee]
+        journal: "*Technology in Society*, 84, 103090"
+        date: "2026"
+        doi: 10.1016/j.techsoc.2025.103090
+        summary: Published online in 2025
+      - title: "Translate patent vacancies into human-readable texts: Identifying technology opportunities with text embedding inversion"
+        authors: ["**Sungsoo Lee**", Hyoduk Shin, Hakyeon Lee]
+        journal: "*Advanced Engineering Informatics*, 68 (Part B), 103661"
+        date: "2025"
+        doi: 10.1016/j.aei.2025.103661
+      - title: An embedding inversion approach to interpretation of patent vacancy
+        authors: ["**Sungsoo Lee**", Hakyeon Lee, Jeonghwan Jeon]
+        journal: "*2024 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM)*, pp. 873–877"
+        date: "2024"
+        doi: 10.1109/IEEM62345.2024.10857259
+        summary: Added to IEEE Xplore in 2025
+    Presentations:
+      - name: An Agentic AI Approach to R&D Proposal Selection
+        summary: Sungsoo Lee and Hakyeon Lee
+        detail: Oral presentation, R&D Management Workshop 2026, Korea University, Seoul · 29 May 2026
+      - name: A Method for Defining Technology Vacancies Using Autoencoders and Embedding Inversion
+        summary: Sungsoo Lee and Hakyeon Lee (이성수, 이학연)
+        detail: Oral presentation, 2024 Joint Spring Conference of the Korean Operations Research and Management Science Society, Korean Institute of Industrial Engineers, and Korea Society for Simulation
+        original_title: 오토인코더 및 임베딩 반전 기반 기술 공백 정의 방법론
+    Patents:
+      - name: Agentic AI-driven Research and Development Proposal Evaluation System and Method
+        summary: Korean patent application 10-2026-0061988 · Filed 6 Apr 2026
+      - name: Apparatus and Method for Translation of Patent Vacancy Technology into Human-readable Texts
+        summary: Korean patent application 10-2024-0058082 · Filed 5 Apr 2024
+    Selected Projects:
+      - name: Prescriptive Technology Intelligence Methodology for AI + X
+        summary: National Research Foundation of Korea (NRF) · Sep 2026 – Present
+      - name: Tech-GPT AI Model Performance Consulting 2026
+        summary: Korea Electronics Association (KEA) · Mar 2026 – Oct 2026
+      - name: LLM and AI Agent-based SaaS Platform for Technology Solution Generation and Evaluation
+        summary: The Seoul Institute · Oct 2025 – Jan 2026
+      - name: Software Taxonomy Refinement and Patent-based Technology Capability Evaluation
+        summary: Korea Institute of Science and Technology Information (KISTI) · May 2024 – Nov 2024
+    Honors & Awards:
+      - name: Top Excellence Award (최우수상), 2nd Tech-GPT Service Competition
+        summary: Team ExpeReach · Korea Electronics Association (KEA) · 2026
+      - name: AI Seoul Tech Research Grant
+        summary: Seoul Future Foundation · 2026
+      - name: Best Master’s Thesis Award
+        summary: BK21 Data Science & Business Potential Program, SeoulTech · 2025
+
+design:
+  theme: classic
+  page:
+    size: a4
+    show_top_note: false
+  typography:
+    font_family: Noto Sans
+    font_size:
+      body: 11pt
+      name: 28pt
+      headline: 10pt
+      connections: 9.5pt
+      section_titles: 13pt
+    alignment: left
+    line_spacing: 0.66em
+  header:
+    alignment: left
+    space_below_name: 0.22cm
+    space_below_headline: 0.32cm
+    space_below_connections: 0.5cm
+    connections:
+      show_icons: false
+      separator: "·"
+  section_titles:
+    space_above: 0.7cm
+    space_below: 0.35cm
+  sections:
+    allow_page_break: false
+    space_between_regular_entries: 1.4em
+  entries:
+    date_and_location_width: 0cm
+    side_space: 0cm
+    space_between_columns: 0cm
+  templates:
+    footer: "NAME · PAGE_NUMBER of TOTAL_PAGES"
+    single_date: YEAR
+    normal_entry:
+      main_column: "**NAME**\nSUMMARY\nORIGINAL_TITLE\nDETAIL"
+      date_and_location_column: ""
+    publication_entry:
+      main_column: "AUTHORS (DATE). TITLE.\nJOURNAL.\nURL\nSUMMARY"
+      date_and_location_column: ""
+
+settings:
+  render_command:
+    dont_generate_markdown: true
+    dont_generate_png: true

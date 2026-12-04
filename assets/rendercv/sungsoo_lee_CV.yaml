@@ -19,7 +19,7 @@ cv:
       - name: M.S. in Data Science
         summary: SeoulTech · Mar 2023 – Feb 2025
         highlights:
-          - "Thesis: *Translate patent vacancies into human-readable texts: Technology opportunities discovery with text embedding inversion*"
+          - "Thesis: *Translating patent vacancies into human-understandable texts using embedding inversion*"
     Research Interests:
       - bullet: Agentic AI for evaluation, including R&D proposal assessment and technology valuation
       - bullet: Technology intelligence and opportunity discovery

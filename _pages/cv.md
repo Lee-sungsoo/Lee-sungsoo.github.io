@@ -25,3 +25,12 @@ nav_order: 4
     <p>My full CV is not posted yet. Feel free to email me for a copy.</p>
   {% endif %}
 </section>
+
+<style>
+  @media (min-width: 992px) {
+    #cv .cv-embed {
+      /* Use the right gutter of the centered content container, with room at the viewport edge. */
+      width: calc(100% + clamp(0px, (100vw - {{ site.max_width }}) / 2 - 1rem, 240px));
+    }
+  }
+</style>

@@ -14,12 +14,15 @@ cv:
     Education:
       - name: Ph.D. in Data Science (in progress)
         summary: SeoulTech · Mar 2025 – Present
-        detail: "Advisor: Prof. Hakyeon Lee"
+        highlights:
+          - "Advisor: Prof. Hakyeon Lee"
       - name: M.S. in Data Science
         summary: SeoulTech · Mar 2023 – Feb 2025
-        detail: "Thesis: *Translate patent vacancies into human-readable texts: Technology opportunities discovery with text embedding inversion*"
+        highlights:
+          - "Thesis: *Translating patent vacancies into human-understandable texts using embedding inversion*"
     Research Interests:
-      - Agentic AI for evaluation, with applications in R&D proposal assessment and technology valuation. Broader interests include technology intelligence and opportunity discovery.
+      - bullet: Agentic AI for evaluation, including R&D proposal assessment and technology valuation
+      - bullet: Technology intelligence and opportunity discovery
     Publications:
       - title: "Transforming market whitespaces into new product concepts: a text embedding and inversion approach"
         authors: [Bin Xuan, "**Sungsoo Lee**", Hakyeon Lee]
@@ -60,19 +63,30 @@ cv:
     Selected Projects:
       - name: Prescriptive Technology Intelligence Methodology for AI + X
         summary: National Research Foundation of Korea (NRF) · Sep 2026 – Present
+        highlights:
+          - Develops prescriptive technology intelligence methods for AI applications across domains.
       - name: Tech-GPT AI Model Performance Consulting 2026
         summary: Korea Electronics Association (KEA) · Mar 2026 – Oct 2026
+        highlights:
+          - Performance evaluation of Tech-GPT AI models.
       - name: LLM and AI Agent-based SaaS Platform for Technology Solution Generation and Evaluation
         summary: The Seoul Institute · Oct 2025 – Jan 2026
+        highlights:
+          - Uses LLMs and AI agents to generate and evaluate technology solutions.
       - name: Software Taxonomy Refinement and Patent-based Technology Capability Evaluation
         summary: Korea Institute of Science and Technology Information (KISTI) · May 2024 – Nov 2024
+        highlights:
+          - Refines software taxonomy and uses patent data to assess technology capabilities.
     Honors & Awards:
       - name: Top Excellence Award (최우수상), 2nd Tech-GPT Service Competition
-        summary: Team ExpeReach · Korea Electronics Association (KEA) · Nov 2026
+        highlights:
+          - Team ExpeReach · Korea Electronics Association (KEA) · Nov 2026
       - name: AI Seoul Tech Research Grant
-        summary: Seoul Future Foundation · 2026
+        highlights:
+          - Seoul Future Foundation · 2026
       - name: Best Master’s Thesis Award
-        summary: BK21 Data Science & Business Potential Program, SeoulTech · 2025
+        highlights:
+          - BK21 Data Science & Business Potential Program, SeoulTech · 2025
 
 design:
   theme: classic
@@ -111,7 +125,7 @@ design:
     footer: "NAME · PAGE_NUMBER of TOTAL_PAGES"
     single_date: YEAR
     normal_entry:
-      main_column: "**NAME**\nSUMMARY\nORIGINAL_TITLE\nDETAIL"
+      main_column: "**NAME**\nSUMMARY\nORIGINAL_TITLE\nDETAIL\nHIGHLIGHTS"
       date_and_location_column: ""
     publication_entry:
       main_column: "AUTHORS (DATE). TITLE.\nJOURNAL.\nURL\nSUMMARY"

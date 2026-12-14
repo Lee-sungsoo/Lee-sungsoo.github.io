@@ -220,6 +220,13 @@ include: ["_pages"]
 exclude:
   - AGENTS.md
   - al-folio-upgrade-report.md
+  - assets/audio/epicaly-short-113909.mp3
+  - assets/bibliography/2018-12-22-distill.bib
+  - assets/json/table_data.json
+  - assets/pdf/example_pdf.pdf
+  - assets/plotly/demo.html
+  - assets/rendercv/
+  - assets/video/pexels-engin-akyurt-6069112-960x540-30fps.mp4
   - bin/
   - CLAUDE.md
   - Dockerfile

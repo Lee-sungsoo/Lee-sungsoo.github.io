@@ -1,11 +1,3 @@
-{% comment %}
-  Local override of al_folio_core's _layouts/bib.liquid. jekyll-scholar renders
-  every entry of {% bibliography %} through this template and wraps it in <li>.
-  Publications are laid out like the project rows: title, a type pill on the
-  right (the `pubtype` field that scripts/notion_sync.py writes), the authors
-  with the site owner in bold, then venue, year and links in one muted line.
-  Styles live in _layouts/about.liquid.
-{% endcomment %}
 {%- comment -%}
   Korean names reach BibTeX as one token (no given name). Such author lists are
   joined with commas only, and the owner is matched on the surname list alone.
@@ -55,25 +47,31 @@
 {%- endcapture -%}
 <div class="pub-row">
   <div class="pub-title">{{ entry.title }}</div>
-  {% if entry.pubtype %}
+  {% if page.url == '/' %}
+    <span class="pub-when">{{ entry.year }}</span>
+  {% elsif entry.pubtype %}
     <span class="pub-type">{{ entry.pubtype }}</span>
   {% endif %}
   {% if authors != "" %}
     <div class="pub-authors">{{ authors }}</div>
   {% endif %}
   <div class="pub-meta">
-    {%- if venue != "" -%}<em>{{ venue }}</em>{%- endif -%}
-    {%- if venue != "" and entry.year -%}{{ ", " }}{%- endif -%}
-    {%- if entry.year -%}{{ entry.year }}{%- endif -%}
-    {%- if entry.doi -%}
-      {{ " · DOI: " }}{{ entry.doi }}
-    {%- endif -%}
-    {%- assign link = entry.html -%}
-    {%- if link == nil or link == "" -%}
-      {%- if entry.doi -%}{%- capture link -%}https://doi.org/{{ entry.doi }}{%- endcapture -%}{%- endif -%}
-    {%- endif -%}
-    {%- if link and link != "" -%}
-      {{ " · " }}<a href="{{ link }}" target="_blank" rel="noopener noreferrer">Link</a>
-    {%- endif -%}
+    {% if page.url == '/' %}
+      <em>{{ venue | split: ',' | first }}</em> · <a href="https://doi.org/{{ entry.doi }}" aria-label="DOI for {{ entry.title | escape }}">DOI</a>
+    {% else %}
+      {%- if venue != "" -%}<em>{{ venue }}</em>{%- endif -%}
+      {%- if venue != "" and entry.year -%}{{ ", " }}{%- endif -%}
+      {%- if entry.year -%}{{ entry.year }}{%- endif -%}
+      {%- if entry.doi -%}
+        {{ " · DOI: " }}{{ entry.doi }}
+      {%- endif -%}
+      {%- assign link = entry.html -%}
+      {%- if link == nil or link == "" -%}
+        {%- if entry.doi -%}{%- capture link -%}https://doi.org/{{ entry.doi }}{%- endcapture -%}{%- endif -%}
+      {%- endif -%}
+      {%- if link and link != "" -%}
+        {{ " · " }}<a href="{{ link }}" target="_blank" rel="noopener noreferrer">Link</a>
+      {%- endif -%}
+    {% endif %}
   </div>
 </div>

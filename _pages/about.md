@@ -8,6 +8,7 @@ description: Sungsoo Lee, Ph.D. student in Data Science at Seoul National Univer
 ---
 
 <section id="about">
+  <h2>About me</h2>
   <p>
     I am a Ph.D. student in the Department of Data Science at Seoul National University of Science and Technology (SeoulTech), advised by Prof. Hakyeon Lee.
   </p>
